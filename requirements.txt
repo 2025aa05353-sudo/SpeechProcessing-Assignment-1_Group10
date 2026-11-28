@@ -1,0 +1,37 @@
+# ==============================================================================
+# File Name    : requirements.txt
+# Course       : BITS Pilani WILP — Speech Processing (Assignment 1)
+# Group        : Group 10 (Sheetal Prakash Baranwal, Prashant Sharma, Nishant Choudhary)
+# Purpose      : Python Package Dependencies for the Smart Home Spoken Command
+#                Recognition System (HMM-GMM).
+#
+# Usage        : Install all required libraries in your Python environment via:
+#                pip install -r requirements.txt
+# ==============================================================================
+
+# Core numerical computing & vectorized array/matrix operations (features.py, train_and_evaluate.py)
+numpy>=1.24.0
+
+# Scientific signal processing & Type-II Discrete Cosine Transform (DCT) for MFCCs (features.py)
+scipy>=1.10.0
+
+# Audio resampling, silence trimming, RMS energy, ZCR, YIN pitch & Delta/Delta-Delta features (features.py, app.py)
+librosa>=0.10.1
+
+# Evaluation metrics: confusion matrix, accuracy score & per-command precision/recall/F1 report (train_and_evaluate.py)
+scikit-learn>=1.3.0
+
+# Continuous-density Left-to-Right HMM-GMM training (Baum-Welch EM) & Viterbi decoding (train_and_evaluate.py)
+hmmlearn>=0.3.0
+
+# Waveform, voiced/unvoiced, DFT/FFT spectrum, MFCC, Viterbi state path & confusion matrix plots (app.py, train_and_evaluate.py)
+matplotlib>=3.7.0
+
+# Tabular data aggregation, CSV export & Streamlit interactive dataframe rendering (app.py, train_and_evaluate.py)
+pandas>=2.0.0
+
+# Interactive multi-tab web application & live smart-home voice command demo UI (app.py)
+streamlit>=1.39.0
+
+# Fast, lossless 16 kHz mono WAV file reading for raw amplitude & waveform extraction (features.py, app.py)
+soundfile>=0.12.1
